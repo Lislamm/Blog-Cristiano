@@ -1,97 +1,176 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jóvenes Avivados | Blog Cristiano</title>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jóvenes Apasionados: un blog cristiano para jóvenes y para todo aquel que quiera conocer a Jesús y vivir su fe con pasión y propósito.">
+  <meta name="keywords" content="blog cristiano, jóvenes cristianos, fe, propósito, Dios, Jesús, juventud">
+  <title>Jóvenes Apasionados | Blog Cristiano</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="icon" href="img/favicon.png" type="image/png">
 </head>
 <body>
 
+  <!-- HEADER -->
   <header class="header">
-    <div class="container header__inner">
-      <a href="index.html" class="logo">
-        <span class="logo__icon">🔥</span>
-        <span class="logo__text">Jóvenes <em>Avivados.</em></span>
-      </a>
+    <div class="contenedor header__contenido">
+      <a href="index.html" class="logo">🔥 Jóvenes Apasionados</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
       <nav class="nav" id="nav">
-        <ul class="nav__list">
+        <ul>
           <li><a href="index.html">Inicio</a></li>
-          <li><a href="devocionales.html">Devocionales</a></li>
-          <li><a href="musica.html">Música</a></li>
-          <li><a href="testimonios.html">Testimonios</a></li>
+          <li><a href="#entradas">Blog</a></li>
+          <li><a href="sobre.html">Sobre mí</a></li>
           <li><a href="contacto.html">Contacto</a></li>
         </ul>
       </nav>
-      <button class="nav-toggle" id="navToggle" aria-label="Menú">
-        <span></span><span></span><span></span>
-      </button>
     </div>
   </header>
 
+  <!-- HERO -->
   <section class="hero">
-    <div class="hero__overlay"></div>
-    <div class="container hero__content">
-      <p class="hero__tag">Blog para jóvenes cristianos</p>
-      <h1 class="hero__title">Encendidos por el <span>Fuego</span> de Cristo.</h1>
-      <p class="hero__subtitle">
-        Un espacio para crecer en fe, compartir testimonios y vivir el evangelio con pasión.
-      </p>
-      <div class="hero__actions">
-        <a href="devocionales.html" class="btn btn--primary">Leer devocionales</a>
-        <a href="contacto.html" class="btn btn--ghost">Únete a la comunidad</a>
-      </div>
+    <div class="contenedor">
+      <h1>Vive tu fe con <span>pasión</span></h1>
+      <p>Un espacio para jóvenes que no se conforman con una fe tibia, y para todo corazón que busca la verdad. Aquí hablamos de propósito, identidad y de un Dios que transforma.</p>
+      <a href="#entradas" class="btn">Leer el blog</a>
     </div>
   </section>
 
-  <section class="section">
-    <div class="container">
-      <div class="section__head">
-        <h2 class="section__title">Explora el blog</h2>
-        <p class="section__subtitle">Elige un apartado y sumérgete</p>
-      </div>
-      <div class="grid grid--cards">
-        <a href="devocionales.html" class="card card--link">
-          <div class="card__img" style="background-image:url('https://images.unsplash.com/photo-1504052434569-70ad5836ab65?w=800')"></div>
-          <div class="card__body">
-            <span class="card__category">Devocionales</span>
-            <h3 class="card__title">Palabra fresca para tu día</h3>
-            <p class="card__text">Reflexiones cortas y profundas para crecer en fe.</p>
-            <span class="link">Entrar →</span>
-          </div>
-        </a>
-        <a href="musica.html" class="card card--link">
-          <div class="card__img" style="background-image:url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800')"></div>
-          <div class="card__body">
-            <span class="card__category">Música</span>
-            <h3 class="card__title">Playlists que inspiran</h3>
-            <p class="card__text">Adoración, alabanza y lo-fi cristiano.</p>
-            <span class="link">Entrar →</span>
-          </div>
-        </a>
-        <a href="testimonios.html" class="card card--link">
-          <div class="card__img" style="background-image:url('https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=800')"></div>
-          <div class="card__body">
-            <span class="card__category">Testimonios</span>
-            <h3 class="card__title">Vidas transformadas</h3>
-            <p class="card__text">Historias reales de jóvenes que encontraron a Cristo.</p>
-            <span class="link">Entrar →</span>
-          </div>
-        </a>
-      </div>
-    </div>
+  <!-- BUSCADOR -->
+  <section class="buscador contenedor">
+    <input type="text" id="buscador" placeholder="🔍 Buscar una entrada...">
   </section>
 
+  <!-- ENTRADAS -->
+  <main class="contenedor main-grid" id="entradas">
+
+    <section class="entradas">
+
+      <article class="entrada">
+        <img src="img/entrada1.jpg" alt="Joven apasionado por Dios">
+        <div class="entrada__contenido">
+          <a href="categorias/fe.html" class="categoria">Fe</a>
+          <h2>¿Qué significa ser un joven apasionado por Dios?</h2>
+          <p>La pasión no es un sentimiento momentáneo, es una decisión diaria. Descubre cómo vivir una fe que encienda tu generación...</p>
+          <a href="entradas/joven-apasionado.html" class="leer-mas">Leer más →</a>
+        </div>
+      </article>
+
+      <article class="entrada">
+        <img src="img/entrada2.jpg" alt="Identidad en Cristo">
+        <div class="entrada__contenido">
+          <a href="categorias/identidad.html" class="categoria">Identidad</a>
+          <h2>Encontrando tu identidad en Cristo</h2>
+          <p>El mundo te dice quién debes ser, pero Dios ya te dijo quién eres. Un devocional para jóvenes que luchan con la autoestima...</p>
+          <a href="entradas/identidad-en-cristo.html" class="leer-mas">Leer más →</a>
+        </div>
+      </article>
+
+      <article class="entrada">
+        <img src="img/entrada3.jpg" alt="Oración que transforma">
+        <div class="entrada__contenido">
+          <a href="categorias/oracion.html" class="categoria">Oración</a>
+          <h2>La oración que cambia todo</h2>
+          <p>No necesitas palabras perfectas, solo un corazón dispuesto. Aprende a construir un altar personal con Dios...</p>
+          <a href="entradas/oracion-que-cambia.html" class="leer-mas">Leer más →</a>
+        </div>
+      </article>
+
+      <article class="entrada">
+        <img src="img/entrada4.jpg" alt="Propósito eterno">
+        <div class="entrada__contenido">
+          <a href="categorias/proposito.html" class="categoria">Propósito</a>
+          <h2>Tu vida tiene un propósito eterno</h2>
+          <p>No eres un accidente. Fuiste creado con un propósito que va más allá de esta vida. Descubre el plan de Dios para ti...</p>
+          <a href="entradas/proposito-eterno.html" class="leer-mas">Leer más →</a>
+        </div>
+      </article>
+
+      <article class="entrada">
+        <img src="img/entrada5.jpg" alt="Jesús te llama">
+        <div class="entrada__contenido">
+          <a href="categorias/fe.html" class="categoria">Fe</a>
+          <h2>Jesús te está llamando: ¿le responderás?</h2>
+          <p>Si nunca has conocido a Jesús o te has alejado de Él, esta entrada es para ti. Su amor no tiene condiciones...</p>
+          <a href="entradas/jesus-te-esta-llamando.html" class="leer-mas">Leer más →</a>
+        </div>
+      </article>
+
+      <article class="entrada">
+        <img src="img/entrada6.jpg" alt="Fe sin miedo">
+        <div class="entrada__contenido">
+          <a href="categorias/fe.html" class="categoria">Fe</a>
+          <h2>Fe sin miedo: cómo confiar en Dios en tiempos difíciles</h2>
+          <p>El miedo paraliza, pero la fe mueve. Aprende a entregar tus temores a Dios y caminar con valentía...</p>
+          <a href="entradas/fe-sin-miedo.html" class="leer-mas">Leer más →</a>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="widget">
+        <h3>Sobre mí</h3>
+        <p>¡Hola! Soy Luis Adonis, un joven apasionado por compartir el amor de Dios con mi generación.</p>
+        <a href="sobre.html" class="btn-small">Conóceme</a>
+      </div>
+
+      <div class="widget">
+        <h3>Categorías</h3>
+        <ul class="categorias">
+          <li><a href="categorias/fe.html">🔥 Fe <span>(3)</span></a></li>
+          <li><a href="categorias/identidad.html">🪪 Identidad <span>(1)</span></a></li>
+          <li><a href="categorias/oracion.html">🙏 Oración <span>(1)</span></a></li>
+          <li><a href="categorias/proposito.html">🎯 Propósito <span>(1)</span></a></li>
+          <li><a href="categorias/testimonios.html">💬 Testimonios <span>(0)</span></a></li>
+        </ul>
+      </div>
+
+      <div class="widget newsletter">
+        <h3>Suscríbete</h3>
+        <p>Recibe devocionales y entradas nuevas en tu correo.</p>
+        <form id="formNewsletter">
+          <input type="email" placeholder="Tu correo" required>
+          <button type="submit" class="btn">Suscribirme</button>
+        </form>
+        <small id="msgNewsletter"></small>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- FOOTER -->
   <footer class="footer">
-    <div class="container footer__inner">
-      <p>© <span id="year"></span> Jóvenes Avivados · Hecho con ❤️ y oración.</p>
-      <div class="footer__socials">
-        <a href="#">Instagram</a><a href="#">YouTube</a><a href="#">TikTok</a>
+    <div class="contenedor footer__grid">
+      <div>
+        <h4>🔥 Jóvenes Apasionados</h4>
+        <p>Un blog cristiano para jóvenes y para todo aquel que quiera conocer a Jesús.</p>
       </div>
+      <div>
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre.html">Sobre mí</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="privacidad.html">Política de privacidad</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sígueme</h4>
+        <div class="redes">
+          <a href="#">Instagram</a>
+          <a href="#">YouTube</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__copy">
+      <p>© 2026 Jóvenes Apasionados. Todos los derechos reservados.</p>
     </div>
   </footer>
 
-  <script src="js/app.js"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>
