@@ -595,8 +595,8 @@ ul {
 
 .btn-red {
   display: inline-block;
-  padding: 10px 22px;
-  border-radius: 50px;
+  padding: 0px 10px;
+  border-radius: 30px;
   text-decoration: none;
   font-weight: 600;
   color: #ffffff;
@@ -624,5 +624,5 @@ ul {
 .tiktok {
   background-color: #000000;
   /* Opcional: detalle cian y magenta característico de TikTok */
-  box-shadow: -2px -2px 0 #25F4EE, 2px 2px 0 #FE2C55;
+  box-shadow: -1px -2px 0 #25F4EE, 2px 2px 0 #FE2C55;
 }
