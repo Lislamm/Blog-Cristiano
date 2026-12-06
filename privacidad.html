@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Política de privacidad de Jóvenes Apasionados.">
+  <title>Política de Privacidad | Jóvenes Apasionados</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <style>
+    .legal-card {
+      background: var(--surface);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      box-shadow: var(--shadow-soft);
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .legal-card h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    .legal-fecha {
+      font-size: 0.86rem;
+      color: var(--text-light);
+      margin-bottom: 24px;
+    }
+
+    .legal-bloque {
+      margin-bottom: 22px;
+    }
+
+    .legal-bloque h2 {
+      font-size: 1.12rem;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .legal-bloque p {
+      color: var(--text-light);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="contenedor header__contenido">
+      <a href="index.html" class="logo">
+        <span class="logo__dot" aria-hidden="true"></span>
+        <span>🔥 Jóvenes Apasionados</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#entradas">Blog</a></li>
+          <li><a href="sobre.html">Sobre mí</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO LEGAL -->
+  <main class="contenedor" style="padding: 32px 0 64px;">
+    <article class="legal-card">
+      <span class="hero__badge">Transparencia &amp; Cuidado</span>
+      <h1>Política de Privacidad</h1>
+      <p class="legal-fecha">Última actualización: 2026</p>
+
+      <div class="legal-bloque">
+        <h2>1. Información que recopilamos</h2>
+        <p>
+          En <strong>Jóvenes Apasionados</strong> respetamos tu privacidad. Solo recopilamos los datos que nos compartes voluntariamente cuando te suscribes al boletín de devocionales (tu correo electrónico) o cuando nos envías un mensaje mediante el formulario de contacto (tu nombre, correo y mensaje).
+        </p>
+      </div>
+
+      <div class="legal-bloque">
+        <h2>2. Uso de la información</h2>
+        <p>
+          Utilizamos tus datos únicamente para responder a tus mensajes, orar por tus peticiones y enviarte nuevas entradas o devocionales si te suscribiste. Nunca vendemos, alquilamos ni compartimos tu información personal con terceros.
+        </p>
+      </div>
+
+      <div class="legal-bloque">
+        <h2>3. Enlaces externos</h2>
+        <p>
+          Este blog puede contener enlaces hacia nuestras redes sociales u otros recursos cristianos externos. No somos responsables de las políticas de privacidad de sitios ajenos a Jóvenes Apasionados.
+        </p>
+      </div>
+
+      <div class="legal-bloque">
+        <h2>4. Tus derechos y contacto</h2>
+        <p>
+          Puedes solicitar en cualquier momento la actualización o eliminación de tu correo de nuestra lista de suscripción escribiéndonos desde la página de <a href="contacto.html" style="color: var(--primary); font-weight: 700;">Contacto</a>.
+        </p>
+      </div>
+
+      <div style="margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--border-soft);">
+        <a href="index.html" class="btn btn--suave">← Volver al inicio</a>
+      </div>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="contenedor footer__grid">
+      <div>
+        <h4>🔥 Jóvenes Apasionados</h4>
+        <p>Un blog cristiano para jóvenes y para todo aquel que quiera conocer a Jesús.</p>
+      </div>
+      <div>
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre.html">Sobre mí</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="privacidad.html">Política de privacidad</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sígueme</h4>
+        <div class="redes">
+          <a href="#">Instagram</a>
+          <a href="#">YouTube</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__copy">
+      <p>© 2026 Jóvenes Apasionados. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('nav');
+    if (menuToggle && nav) {
+      menuToggle.addEventListener('click', () => {
+        const abierto = nav.classList.toggle('abierto');
+        menuToggle.setAttribute('aria-expanded', abierto);
+      });
+    }
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>

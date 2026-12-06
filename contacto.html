@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ponte en contacto con Lis y Lamm en Jóvenes Apasionados. Envíanos tus preguntas, testimonios o peticiones de oración.">
+  <title>Contacto | Jóvenes Apasionados</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <style>
+    .form-aurora {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 22px;
+    }
+
+    .campo {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .campo label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .campo input,
+    .campo select,
+    .campo textarea {
+      width: 100%;
+      padding: 13px 18px;
+      border-radius: 16px;
+      border: 1px solid var(--border-soft);
+      background: var(--surface-solid);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.94rem;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .campo textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    .campo input:focus,
+    .campo select:focus,
+    .campo textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(29, 111, 242, 0.12);
+    }
+
+    .estado-envio {
+      display: none;
+      margin-top: 12px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="contenedor header__contenido">
+      <a href="index.html" class="logo">
+        <span class="logo__dot" aria-hidden="true"></span>
+        <span>🔥 Jóvenes Apasionados</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#entradas">Blog</a></li>
+          <li><a href="sobre.html">Sobre mí</a></li>
+          <li><a href="contacto.html" class="activo">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="contenedor" style="padding: 32px 0 64px;">
+    <div class="main-grid">
+
+      <section class="hero-article" style="padding: 34px;">
+        <span class="hero__badge">Estamos para escucharte</span>
+        <h1 style="font-size: clamp(1.8rem, 3.5vw, 2.45rem); line-height: 1.2; margin-bottom: 12px;">
+          Escríbenos un <span>mensaje</span>
+        </h1>
+        <p style="color: var(--text-light);">
+          ¿Tienes una petición de oración, un testimonio que quieras compartir o una idea para una próxima entrada del blog? Completa el formulario y te responderemos pronto.
+        </p>
+
+        <form class="form-aurora" id="formContacto">
+          <div class="campo">
+            <label for="nombre">Tu nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Daniela" required>
+          </div>
+
+          <div class="campo">
+            <label for="correo">Tu correo electrónico</label>
+            <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+          </div>
+
+          <div class="campo">
+            <label for="motivo">Motivo del mensaje</label>
+            <select id="motivo" name="motivo">
+              <option value="oracion">🙏 Petición de oración</option>
+              <option value="testimonio">💬 Compartir un testimonio</option>
+              <option value="pregunta">❓ Pregunta sobre la fe o el blog</option>
+              <option value="otro">✉️ Otro mensaje</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos lo que hay en tu corazón..." required></textarea>
+          </div>
+
+          <div>
+            <button type="submit" class="btn">Enviar mensaje →</button>
+          </div>
+
+          <div class="estado-envio" id="estadoContacto" role="status">
+            ¡Gracias por escribirnos! Tu mensaje ha sido recibido. Estaremos orando y leyéndote pronto.
+          </div>
+        </form>
+      </section>
+
+      <aside class="sidebar">
+        <div class="widget">
+          <h3>Motivos de oración</h3>
+          <p>
+            Creemos en el poder de orar unos por otros. Si atraviesas un momento difícil, no tienes que caminar solo.
+          </p>
+        </div>
+
+        <div class="widget">
+          <h3>Síguenos en redes</h3>
+          <p style="margin-bottom: 14px;">También compartimos devocionales cortos y versículos cada semana:</p>
+          <div class="redes">
+            <a href="#">Instagram</a>
+            <a href="#">YouTube</a>
+            <a href="#">Facebook</a>
+            <a href="#">TikTok</a>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="contenedor footer__grid">
+      <div>
+        <h4>🔥 Jóvenes Apasionados</h4>
+        <p>Un blog cristiano para jóvenes y para todo aquel que quiera conocer a Jesús.</p>
+      </div>
+      <div>
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre.html">Sobre mí</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="privacidad.html">Política de privacidad</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sígueme</h4>
+        <div class="redes">
+          <a href="#">Instagram</a>
+          <a href="#">YouTube</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__copy">
+      <p>© 2026 Jóvenes Apasionados. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('nav');
+    if (menuToggle && nav) {
+      menuToggle.addEventListener('click', () => {
+        const abierto = nav.classList.toggle('abierto');
+        menuToggle.setAttribute('aria-expanded', abierto);
+      });
+    }
+
+    const formContacto = document.getElementById('formContacto');
+    const estadoContacto = document.getElementById('estadoContacto');
+    if (formContacto && estadoContacto) {
+      formContacto.addEventListener('submit', (e) => {
+        e.preventDefault();
+        estadoContacto.style.display = 'block';
+        formContacto.reset();
+      });
+    }
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>

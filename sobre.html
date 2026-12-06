@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce a Lis y Lamm, el equipo detrás de Jóvenes Apasionados, un blog cristiano para vivir la fe con propósito.">
+  <title>Sobre mí | Jóvenes Apasionados</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="contenedor header__contenido">
+      <a href="index.html" class="logo">
+        <span class="logo__dot" aria-hidden="true"></span>
+        <span>🔥 Jóvenes Apasionados</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#entradas">Blog</a></li>
+          <li><a href="sobre.html" class="activo">Sobre mí</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="contenedor" style="padding: 32px 0 64px;">
+    <div class="main-grid">
+
+      <article class="hero-article" style="padding: 34px;">
+        <span class="hero__badge">Nuestra Historia</span>
+        <h1 style="font-size: clamp(1.8rem, 3.5vw, 2.5rem); line-height: 1.2; margin-bottom: 16px;">
+          Hola, somos <span>Lis y Lamm</span>
+        </h1>
+        <p style="color: var(--text-light); margin-bottom: 16px;">
+          Creamos <strong>Jóvenes Apasionados</strong> con un objetivo claro: compartir palabras de ánimo, verdad bíblica y herramientas prácticas para jóvenes que desean seguir a Jesús sin perder el fuego.
+        </p>
+        <p style="color: var(--text-light); margin-bottom: 24px;">
+          Creemos que la fe no es una rutina vacía ni un cliché de fin de semana, sino una relación viva que transforma cómo amamos, decidimos y enfrentamos cada etapa de la vida.
+        </p>
+
+        <div class="pills" style="margin-top: 0; margin-bottom: 24px;">
+          <span class="pill active">Fe Viva</span>
+          <span class="pill">Identidad</span>
+          <span class="pill">Oración</span>
+          <span class="pill">Propósito</span>
+        </div>
+
+        <div class="hero__acciones">
+          <a href="index.html#entradas" class="btn">Explorar entradas →</a>
+          <a href="contacto.html" class="btn btn--suave">Escribir un mensaje</a>
+        </div>
+      </article>
+
+      <aside class="sidebar">
+        <div class="widget">
+          <h3>Lo que nos mueve</h3>
+          <ul class="categorias">
+            <li><a href="categorias/fe.html">🔥 Encender la fe <span>Ver</span></a></li>
+            <li><a href="categorias/identidad.html">🪪 Identidad en Cristo <span>Ver</span></a></li>
+            <li><a href="categorias/oracion.html">🙏 Vida de oración <span>Ver</span></a></li>
+            <li><a href="categorias/proposito.html">🎯 Propósito eterno <span>Ver</span></a></li>
+          </ul>
+        </div>
+
+        <div class="widget newsletter">
+          <h3>Devocionales al correo</h3>
+          <p>Recibe reflexiones breves y nuevos artículos.</p>
+          <form id="formNewsletter">
+            <input type="email" placeholder="Tu correo" required>
+            <button type="submit" class="btn">Suscribirme</button>
+          </form>
+          <small id="msgNewsletter"></small>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="contenedor footer__grid">
+      <div>
+        <h4>🔥 Jóvenes Apasionados</h4>
+        <p>Un blog cristiano para jóvenes y para todo aquel que quiera conocer a Jesús.</p>
+      </div>
+      <div>
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="sobre.html">Sobre mí</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="privacidad.html">Política de privacidad</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sígueme</h4>
+        <div class="redes">
+          <a href="#">Instagram</a>
+          <a href="#">YouTube</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__copy">
+      <p>© 2026 Jóvenes Apasionados. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('nav');
+    if (menuToggle && nav) {
+      menuToggle.addEventListener('click', () => {
+        const abierto = nav.classList.toggle('abierto');
+        menuToggle.setAttribute('aria-expanded', abierto);
+      });
+    }
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
