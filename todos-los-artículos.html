@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todos los artículos</title>
+  <link rel="stylesheet" href="css/estilo.css" />
+  <style>
+    .todos-wrapper { max-width: 1100px; margin: 30px auto; padding: 0 16px; }
+    .filtros-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .filtro-btn { padding: 8px 14px; border: 1px solid #d1d5db; border-radius: 999px; background: var(--primary); cursor: pointer; font-weight: 600; }
+    .filtro-btn.activo { background: #583107; color: #fff; border-color: #111827; }
+    .grid-articulos { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+    .card-articulo { border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden; background: var(--primary); }
+    .card-articulo img { width: 100%; height: 170px; object-fit: cover; display: block; }
+    .card-body { padding: 16px; }
+    .card-cat { font-size: 0.78rem; font-weight: 700; color: #d97706; text-transform: uppercase; }
+    .card-titulo { margin: 6px 0 8px; font-size: 1.05rem; }
+    .card-titulo a { text-decoration: none; color: #111827; }
+    .card-resumen { font-size: 0.88rem; color: #4b5563; margin-bottom: 12px; }
+    .leer-link { font-weight: 600; text-decoration: none; color: #07090c; }
+  </style>
+</head>
+<body>
+  <main class="todos-wrapper">
+    <h1>Todos los artículos</h1>
+
+    <div class="filtros-bar" id="filtros-categorias">
+      <button class="filtro-btn activo" data-cat="Todas">Todas</button>
+      <button class="filtro-btn" data-cat="Fe">Fe</button>
+      <button class="filtro-btn" data-cat="Identidad">Identidad</button>
+      <button class="filtro-btn" data-cat="Oración">Oración</button>
+      <button class="filtro-btn" data-cat="Propósito">Propósito</button>
+      <button class="filtro-btn" data-cat="Testimonios">Testimonios</button>
+    </div>
+
+    <div class="grid-articulos" id="grid-todos-articulos"></div>
+    <p><a href="index.html">← Volver al inicio</a></p>
+  </main>
+
+  <script>
+    const todosArticulos = [
+      {
+        titulo: "Fe sin miedo: cómo confiar en Dios en tiempos difíciles",
+        categoria: "Fe",
+        imagen: "img/entrada6.jpg",
+        resumen: "Descubre cómo enfrentar la incertidumbre y fortalecer tu confianza en Dios.",
+        url: "entradas/fe-sin-miedo.html"
+      },
+      {
+        titulo: "Jesús te está llamando: ¿le responderás?",
+        categoria: "Fe",
+        imagen: "img/entrada5.jpg",
+        resumen: "Una invitación a escuchar su voz y dar el paso.",
+        url: "entradas/jesus-te-esta-llamando.html"
+      },
+      {
+        titulo: "Tu vida tiene un propósito eterno",
+        categoria: "Propósito",
+        imagen: "img/entrada4.jpg",
+        resumen: "No eres un accidente; descubre el propósito que Dios diseñó para ti.",
+        url: "entradas/proposito-eterno.html"
+      },
+      {
+        titulo: "La oración que cambia todo",
+        categoria: "Oración",
+        imagen: "img/entrada3.jpg",
+        resumen: "No necesitas palabras perfectas para hablar con Dios.",
+        url: "entradas/oracion-que-cambia.html"
+      },
+      {
+        titulo: "Encontrando tu identidad en Cristo",
+        categoria: "Identidad",
+        imagen: "img/entrada2.jpg",
+        resumen: "El mundo te dice quién debes ser, pero tu identidad está en Dios.",
+        url: "entradas/identidad-en-cristo.html"
+      },
+      {
+        titulo: "¿Qué significa ser un joven apasionado por Dios?",
+        categoria: "Fe",
+        imagen: "img/entrada1.jpg",
+        resumen: "La pasión no es un sentimiento momentáneo.",
+        url: "entradas/joven-apasionado.html"
+      }
+    ];
+
+    const grid = document.getElementById("grid-todos-articulos");
+    const botones = document.querySelectorAll(".filtro-btn");
+
+    function renderizarArticulos(categoria) {
+      const filtrados = categoria === "Todas"
+        ? todosArticulos
+        : todosArticulos.filter(item => item.categoria === categoria);
+
+      if (filtrados.length === 0) {
+        grid.innerHTML = "<p>No hay artículos en esta categoría todavía.</p>";
+        return;
+      }
+
+      grid.innerHTML = filtrados.map(art => `
+        <article class="card-articulo">
+          <img src="${art.imagen}" alt="${art.titulo}" />
+          <div class="card-body">
+            <span class="card-cat">${art.categoria}</span>
+            <h2 class="card-titulo"><a href="${art.url}">${art.titulo}</a></h2>
+            <p class="card-resumen">${art.resumen}</p>
+            <a class="leer-link" href="${art.url}">Leer artículo →</a>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    botones.forEach(btn => {
+      btn.addEventListener("click", () => {
+        botones.forEach(b => b.classList.remove("activo"));
+        btn.classList.add("activo");
+        renderizarArticulos(btn.dataset.cat);
+      });
+    });
+
+    renderizarArticulos("Todas");
+  </script>
+</body>
+</html>

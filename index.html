@@ -66,7 +66,7 @@
         <div class="entrada__contenido">
           <a href="categorias/fe.html" class="categoria">Fe</a>
           <h2>¿Qué significa ser un joven apasionado por Dios?</h2>
-          <p>La pasión no es un sentimiento momentáneo, es una decisión diaria. Descubre cómo vivir una fe que encienda tu generación...</p>
+          <p>La pasión no es un sentimiento momentáneo...</p>
           <a href="entradas/joven-apasionado.html" class="leer-mas">Leer más →</a>
         </div>
       </article>
@@ -76,7 +76,7 @@
         <div class="entrada__contenido">
           <a href="categorias/identidad.html" class="categoria">Identidad</a>
           <h2>Encontrando tu identidad en Cristo</h2>
-          <p>El mundo te dice quién debes ser, pero Dios ya te dijo quién eres. Un devocional para jóvenes que luchan con la autoestima...</p>
+          <p>El mundo te dice quién debes ser...</p>
           <a href="entradas/identidad-en-cristo.html" class="leer-mas">Leer más →</a>
         </div>
       </article>
@@ -86,7 +86,7 @@
         <div class="entrada__contenido">
           <a href="categorias/oracion.html" class="categoria">Oración</a>
           <h2>La oración que cambia todo</h2>
-          <p>No necesitas palabras perfectas, solo un corazón dispuesto. Aprende a construir un altar personal con Dios...</p>
+          <p>No necesitas palabras perfectas...</p>
           <a href="entradas/oracion-que-cambia.html" class="leer-mas">Leer más →</a>
         </div>
       </article>
@@ -96,7 +96,7 @@
         <div class="entrada__contenido">
           <a href="categorias/proposito.html" class="categoria">Propósito</a>
           <h2>Tu vida tiene un propósito eterno</h2>
-          <p>No eres un accidente. Fuiste creado con un propósito que va más allá de esta vida. Descubre el plan de Dios para ti...</p>
+          <p>No eres un accidente...</p>
           <a href="entradas/proposito-eterno.html" class="leer-mas">Leer más →</a>
         </div>
       </article>
@@ -106,7 +106,7 @@
         <div class="entrada__contenido">
           <a href="categorias/fe.html" class="categoria">Fe</a>
           <h2>Jesús te está llamando: ¿le responderás?</h2>
-          <p>Si nunca has conocido a Jesús o te has alejado de Él, esta entrada es para ti. Su amor no tiene condiciones...</p>
+          <p>Si nunca has conocido a Jesús...</p>
           <a href="entradas/jesus-te-esta-llamando.html" class="leer-mas">Leer más →</a>
         </div>
       </article>
@@ -116,7 +116,7 @@
         <div class="entrada__contenido">
           <a href="categorias/fe.html" class="categoria">Fe</a>
           <h2>Fe sin miedo: cómo confiar en Dios en tiempos difíciles</h2>
-          <p>El miedo paraliza, pero la fe mueve. Aprende a entregar tus temores a Dios y caminar con valentía...</p>
+          <p>El miedo paraliza, pero la fe mueve...</p>
           <a href="entradas/fe-sin-miedo.html" class="leer-mas">Leer más →</a>
         </div>
       </article>
@@ -141,6 +141,95 @@
           <li><a href="categorias/testimonios.html">💬 Testimonios <span>(0)</span></a></li>
         </ul>
       </div>
+
+      <!-- ========================================== -->
+<!-- 1. TARJETA: EL ARTÍCULO MÁS RECIENTE        -->
+<!-- ========================================== -->
+<div class="widget newsletter">
+  <h3 class="sidebar-title">El artículo más reciente</h3>
+
+  <div class="recent-post-box">
+    <span class="post-badge" id="latest-post-badge">🔥 Fe • Nuevo</span>
+    <h4 class="recent-post-title">
+      <a href="fe-sin-miedo.html" id="latest-post-link">
+        Fe sin miedo: cómo confiar en Dios en tiempos difíciles
+      </a>
+    </h4>
+    
+    <a href="fe-sin-miedo.html" id="latest-post-cta" class="btn-all-posts" style="margin-bottom: 8px; background-color: #757690; color: #ffffff;">
+      Leer artículo →
+    </a>
+    <a href="todos-los-artículos.html" class="btn-all-posts">
+      Ver todos los artículos →
+    </a>
+  </div>
+</div>
+
+<script>
+  const articulosBlog = [
+    {
+      titulo: "Fe sin miedo: cómo confiar en Dios en tiempos difíciles",
+      categoria: "Fe",
+      fecha: "2026-12-09",
+      resumen: "Descubre cómo enfrentar la incertidumbre y fortalecer tu confianza en Dios en medio de las pruebas.",
+      url: "entradas/fe-sin-miedo.html", // Cambia esto por la ruta real de tu archivo o sección del artículo
+      nuevo: true
+    },
+    {
+      titulo: "Jesús te está llamando: ¿le responderás?",
+      categoria: "Fe",
+      fecha: "2026-12-05",
+      resumen: "Una invitación a escuchar su voz y dar el paso.",
+      url: "jesus-te-esta-llamando.html",
+      nuevo: false
+    }
+  ];
+
+  function actualizarUltimoArticulo() {
+    if (!articulosBlog.length) return;
+
+    const masReciente = [...articulosBlog].sort((a, b) => new Date(b.fecha) - new Date(a.fecha))[0];
+
+    const badge = document.getElementById("latest-post-badge");
+    const link = document.getElementById("latest-post-link");
+    const excerpt = document.getElementById("latest-post-excerpt");
+    const cta = document.getElementById("latest-post-cta");
+
+    if (badge) badge.textContent = masReciente.nuevo ? `🔥 ${masReciente.categoria} • Nuevo` : `📌 ${masReciente.categoria}`;
+    if (link) {
+      link.textContent = masReciente.titulo;
+      link.href = masReciente.url;
+    }
+    if (excerpt) excerpt.textContent = masReciente.resumen;
+    if (cta) cta.href = masReciente.url;
+  }
+
+  document.addEventListener("DOMContentLoaded", actualizarUltimoArticulo);
+</script>
+
+<!-- ========================================== -->
+<!-- 2. TARJETA: ESTADÍSTICAS DE VISITAS        -->
+<!-- ========================================== -->
+<div class="widget newsletter">
+  <h3 class="sidebar-title">Actividad del sitio</h3>
+  
+  <ul class="stats-list">
+    <li class="stat-item">
+      <span class="stat-label">
+        <span class="online-dot"></span> En línea ahora
+      </span>
+      <span class="stat-value" id="online-count">1</span>
+    </li>
+    <li class="stat-item">
+      <span class="stat-label">📅 Visitas hoy</span>
+      <span class="stat-value" id="today-visits">0</span>
+    </li>
+    <li class="stat-item">
+      <span class="stat-label">📊 Visitas totales</span>
+      <span class="stat-value" id="total-visits">0</span>
+    </li>
+  </ul>
+</div>
 
       <div class="widget newsletter">
         <h3>Suscríbete</h3>
@@ -224,7 +313,49 @@
     if (buscador) {
       buscador.addEventListener('input', filtrarEntradas);
     }
+
   </script>
+  <script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+  import { getDatabase, ref, runTransaction, onValue, push, onDisconnect, set } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js";
+
+  const firebaseConfig = {
+    databaseURL: "https://TU-PROYECTO-default-rtdb.firebaseio.com" // <-- Pon aquí tu URL de Firebase
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getDatabase(app);
+
+  const todayKey = new Date().toISOString().slice(0, 10);
+  const totalRef = ref(db, 'stats/total');
+  const todayRef = ref(db, `stats/daily/${todayKey}`);
+  const onlineListRef = ref(db, 'stats/online');
+
+  // 1. Registrar visita única por sesión
+  if (!sessionStorage.getItem('visited_blog')) {
+    runTransaction(totalRef, (current) => (current || 0) + 1);
+    runTransaction(todayRef, (current) => (current || 0) + 1);
+    sessionStorage.setItem('visited_blog', 'true');
+  }
+
+  // 2. Control de usuarios en línea en tiempo real
+  const myConnectionRef = push(onlineListRef);
+  set(myConnectionRef, true);
+  onDisconnect(myConnectionRef).remove(); // Se borra automáticamente al cerrar la pestaña
+
+  // 3. Actualizar los números en el HTML en vivo
+  onValue(totalRef, (snap) => {
+    document.getElementById('total-visits').textContent = snap.val() || 0;
+  });
+
+  onValue(todayRef, (snap) => {
+    document.getElementById('today-visits').textContent = snap.val() || 0;
+  });
+
+  onValue(onlineListRef, (snap) => {
+    document.getElementById('online-count').textContent = snap.size || 1;
+  });
+</script>
   <script src="js/script.js"></script>
 </body>
 </html>
