@@ -2,25 +2,27 @@
    ESTILO 1: AURORA & CARDS SUAVES
    ========================================= */
 :root {
-  --bg: #f8faff;
-  --surface: rgba(255, 255, 255, 0.88);
-  --surface-solid: #ffffff;
-  --text-main: #0f172a;
-  --text-light: #64748b;
-  --primary: #1d6ff2;
-  --primary-hover: #1558c0;
-  --chip-bg: #eef2ff;
-  --chip-text: #3730a3;
-  --border-soft: rgba(15, 23, 42, 0.07);
-  --shadow-soft: 0 10px 30px rgba(15, 23, 42, 0.05);
-  --radius-lg: 24px;
-  --radius-md: 18px;
+  --glass-bg: rgba(34, 38, 42, 0.56);
+  --glass-bg-elevated: rgba(255, 255, 255, 0.11);
+  --glass-border: rgba(255, 255, 255, 0.18);
+  --glass-highlight: rgba(255, 255, 255, 0.25);
+  --text-primary: #f5d6d6;
+  --text-secondary: rgba(255, 255, 255, 0.68);
+  --text-muted: rgba(255, 255, 255, 0.45);
+  --bubble-incoming: rgba(145, 118, 102, 0.52);
+  --bubble-outgoing: rgba(74, 134, 168, 0.58);
+  --accent: #38bdf8;
+  --danger: #f87171;
+  --radius-xl: 30px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
 }
 
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
 }
 
 html {
@@ -34,9 +36,9 @@ body {
   line-height: 1.6;
   min-height: 100vh;
   background-image:
-    radial-gradient(circle at 12% 10%, rgba(165, 216, 255, 0.65), transparent 40%),
-    radial-gradient(circle at 88% 15%, rgba(233, 213, 255, 0.65), transparent 42%),
-    radial-gradient(circle at 75% 88%, rgba(186, 230, 253, 0.55), transparent 45%);
+    radial-gradient(circle at 12% 10%, rgba(0, 47, 81, 0.65), transparent 40%),
+    radial-gradient(circle at 88% 15%, rgba(67, 65, 69, 0.65), transparent 42%),
+    radial-gradient(circle at 75% 88%, rgba(27, 74, 100, 0.55), transparent 45%);
 }
 
 img {
