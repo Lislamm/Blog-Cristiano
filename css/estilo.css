@@ -557,30 +557,41 @@ ul {
    RESPONSIVE
    ========================================= */
 @media (max-width: 900px) {
-  .main-grid { grid-template-columns: 1fr; }
-  .footer__grid { grid-template-columns: 1fr; }
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
 }
 
-@media (max-width: 700px) {
-  .menu-toggle { display: block; }
+@media (max-width: 720px) {
+  .header__contenido {
+    border-radius: 24px;
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
 
   .nav {
     display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    background: var(--negro);
-    padding: 20px;
+    width: 100%;
+    padding-top: 8px;
   }
 
-  .nav.abierto { display: block; }
+  .nav.abierto {
+    display: block;
+  }
 
-  .nav ul { flex-direction: column; gap: 15px; }
-
-  .hero h1 { font-size: 2rem; }
-
-  .entrada { grid-template-columns: 1fr; }
+  .nav ul {
+    flex-direction: column;
+    align-items: stretch;
+  }
 
   .nav a {
     padding: 10px 14px;
@@ -768,7 +779,7 @@ ul {
   object-fit: cover;
   object-position: center top; /* Ayuda a no cortar cabezas/rostros */
   object-fit: cover;
-  border: 2px solid #6b612f;
+  border: 2px solid #83752f;
   transition: transform 0.25s ease, filter 0.25s ease;
 }
 
