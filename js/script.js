@@ -1,3 +1,5 @@
+
+
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Menú móvil en todas las páginas
   const menuToggle = document.getElementById('menuToggle');
